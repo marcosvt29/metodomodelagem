@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eBook Premium - Modelagem de Corpinho Base</title>
+  <meta name="description" content="Aprenda a modelar o corpinho base com técnica profissional. eBook Premium por apenas R$19,90!">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body {
+      background: radial-gradient(circle at top, #15214a 0%, #0c122a 100%);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px 10px 60px;
+      min-height: 100vh;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+      background: linear-gradient(180deg, rgba(30,45,90,0.6) 0%, rgba(15,25,50,0.85) 100%);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 25px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.6), inset 0 0 15px rgba(212,175,55,0.05);
+      overflow: hidden;
+      position: relative;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 25px 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .logo svg {
+      width: 60px;
+      height: 60px;
+      fill: url(#goldGradient);
+      filter: drop-shadow(0 0 6px rgba(212,175,55,0.4));
+    }
+
+    .brand-name {
+      font-size: 1.4em;
+      font-weight: 700;
+      color: #f6e27f;
+      margin-left: 10px;
+      text-shadow: 0 0 8px rgba(212,175,55,0.4);
+      letter-spacing: 1px;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      color: #f6e27f;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1em;
+      color: #eaeaea;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+
+    .cta-top {
+      display: inline-block;
+      background: linear-gradient(135deg, #d4af37, #f6e27f);
+      color: #1a1a1a;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 14px 35px;
+      border-radius: 50px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-top:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.4);
+    }
+
+    @keyframes shimmer {
+      0% { left: -75px; opacity: 0; }
+      50% { left: 100%; opacity: 1; }
+      100% { left: 100%; opacity: 0; }
+    }
+
+    section {
+      padding: 40px 25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h2 {
+      text-align: center;
+      color: #f6e27f;
+      font-size: 1.4em;
+      margin-bottom: 25px;
+      font-weight: 600;
+    }
+
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .benefit {
+      background: linear-gradient(90deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.1) 100%);
+      border-left: 4px solid #d4af37;
+      border-radius: 15px;
+      padding: 18px;
+      box-shadow: inset 0 0 10px rgba(212,175,55,0.05);
+    }
+
+    .benefit h3 {
+      color: #f6e27f;
+      margin-bottom: 6px;
+      font-size: 1.05em;
+    }
+
+    .benefit p {
+      color: #e6e6e6;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    .video-section {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .video-section video {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+      border: 2px solid rgba(255,255,255,0.15);
+    }
+
+    .price-section {
+      text-align: center;
+      background: linear-gradient(180deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.04) 100%);
+      border-radius: 20px;
+      padding: 50px 25px;
+      margin-top: 40px;
+      box-shadow: inset 0 0 20px rgba(212,175,55,0.05);
+    }
+
+    .price-section h2 {
+      color: #d4af37;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .price-section p {
+      color: #e8e8e8;
+      margin-bottom: 25px;
+      font-size: 0.95em;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #d4af37, #f6e27f);
+      color: #1a1a1a;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 15px 50px;
+      border-radius: 50px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    .cta-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.4);
+    }
+      
+      .logo-img {
+  width: 80px; /* tamanho da logo */
+  height: auto;
+  filter: drop-shadow(0 0 6px rgba(212,175,55,0.3));
+}
+
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.85em;
+      color: rgba(255,255,255,0.6);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width:600px) {
+      header h1 { font-size: 1.6em; }
+      .cta-top, .cta-button { width: 100%; padding: 14px 0; }
+      .benefit p { font-size: 0.9em; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header class="fade-in">
+      <div class="logo">
+       <img src="doporto.png" alt="Modelagem Premium" class="logo-img">
+      </div>
+
+      <h1>Aprenda a Fazer Modelagem de um Corpinho Base</h1>
+      <p>Domine a base da costura e crie roupas com caimento perfeito — mesmo se você for iniciante!</p>
+      <a href="#comprar" class="cta-top">QUERO MEU EBOOK POR R$19,90</a>
+    </header>
+
+    <section class="fade-in">
+      <h2>✨ O que você vai aprender</h2>
+      <div class="benefits">
+        <div class="benefit">
+          <h3>📏 Técnicas Profissionais</h3>
+          <p>Aprenda o passo a passo da modelagem base feminina com medidas e proporções exatas.</p>
+        </div>
+        <div class="benefit">
+          <h3>🧵 Simples e Didático</h3>
+          <p>Conteúdo direto, ilustrado e fácil de entender, ideal para quem está começando.</p>
+        </div>
+        <div class="benefit">
+          <h3>💡 Crie Suas Próprias Peças</h3>
+          <p>Transforme o corpinho base em blusas, vestidos e modelagens personalizadas.</p>
+        </div>
+        <div class="benefit">
+          <h3>🎁 Bônus Exclusivo</h3>
+          <p>Tipos de pences + Recorte princesa!</p>
+        </div>
+      </div>
+
+      <div class="video-section fade-in">
+        <h2>🎥 Veja uma prévia do eBook</h2>
+        <video autoplay muted loop playsinline>
+          <source src="molde3.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+
+      <div class="price-section fade-in" id="comprar">
+        <h2>Adquira o eBook por apenas R$19,90</h2>
+        <p>Oferta especial — acesso imediato após a compra!</p>
+        <a class="cta-button" href="https://go.hotmart.com/B102788765I?dp=1" target="_blank">COMPRAR AGORA</a>
+        <p style="margin-top:15px; font-size:0.9em; opacity:0.9;">Pagamento 100% seguro via Hotmart</p>
+      </div>
+    </section>
+
+    <footer class="fade-in">
+      © 2025 Modelagens do Porto — Todos os direitos reservados.
+    </footer>
+  </div>
+
+  <script>
+    const elements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.2 });
+    elements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
